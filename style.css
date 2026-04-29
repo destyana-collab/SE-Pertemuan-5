@@ -66,6 +66,7 @@ body {
   color: #fff;
 }
 
+<<<<<<< HEAD
 .hero-stat {
   border-left: 3px solid var(--brand-maroon);
   padding-left: 1rem;
@@ -83,6 +84,8 @@ body {
   letter-spacing: 0.06em;
 }
 
+=======
+>>>>>>> ba1221215a5f4091004122d8f62c8ed0e87f56b1
 /* ── Services ───────────────────────────────────────── */
 #services {
   background: #fcf7f9;
@@ -123,6 +126,7 @@ body {
   align-items: center;
   justify-content: center;
 }
+
 .about-check {
   color: var(--brand-maroon);
 }
@@ -187,18 +191,34 @@ footer {
   background: var(--brand-dark);
   color: #64748b;
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> ba1221215a5f4091004122d8f62c8ed0e87f56b1
 footer a {
   color: #64748b;
   text-decoration: none;
 }
+<<<<<<< HEAD
 footer a:hover {
   color: var(--brand-maroon-light);
 }
+=======
+
+footer a:hover {
+  color: var(--brand-maroon-light);
+}
+
+>>>>>>> ba1221215a5f4091004122d8f62c8ed0e87f56b1
 footer .footer-brand {
   color: #f1f5f9;
   font-weight: 700;
   font-size: 1.2rem;
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> ba1221215a5f4091004122d8f62c8ed0e87f56b1
 footer .footer-brand span {
   color: var(--brand-maroon-light);
 }
